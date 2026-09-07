@@ -14,13 +14,53 @@
 </p>
 
 <p align="center">
-  I build zero-dependency frontend components, browser-based developer tools, Linux automation,<br>
-  backend systems, and native desktop utilities.
+  I build fast, dependency-light tools that are easy to embed,<br>
+  deploy, and maintain — from web components to Linux automation.
 </p>
 
 <p align="center">
   <sub>Based in the Czech Republic &middot; focused on software that is useful, fast, and pleasant to work with</sub>
 </p>
+
+<p align="center">
+  Open to interesting collaborations on developer tools, frontend components, and automation.<br>
+  <a href="mailto:neikiri@neikiri@dev">Get in touch by email</a>
+</p>
+
+---
+
+<h2 align="center">✨ Featured Projects</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Neiki's Editor</h3>
+      <p>A zero-dependency WYSIWYG editor that turns a textarea or element into a complete editing surface through a single script tag. It includes rich content tools, themes, localization, sanitization, and an extensible plugin API.</p>
+      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Web Components</code></p>
+      <p><a href="https://github.com/neikiri/neiki-editor">Repository</a> &middot; <a href="https://neikiri.dev/editor">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Neiki's Page Editor</h3>
+      <p>A dependency-free visual CMS editor for complete HTML pages. It renders content and its CSS in an isolated iframe canvas, enabling accurate page editing without letting editor UI and page styles interfere.</p>
+      <p><code>JavaScript</code> <code>PHP</code> <code>HTML</code> <code>CSS</code> <code>Web Components</code></p>
+      <p><a href="https://github.com/neikiri/neiki-page-editor">Repository</a> &middot; <a href="https://neikiri.dev/page-editor">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Bash Prompt Generator</h3>
+      <p>An interactive browser tool for designing Bash PS1 prompts visually. Users combine prompt elements, customize their styling, preview the result, and copy a ready-to-use configuration for <code>.bashrc</code>.</p>
+      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Bash</code></p>
+      <p><a href="https://github.com/neikiri/bash-prompt-generator">Repository</a> &middot; <a href="https://neikiri.dev/bash-prompt-generator/">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>ShareCrate</h3>
+      <p>A self-hosted private file-sharing application for Apache and MySQL. It creates secure, short-lived links with optional passwords and download limits, while offering browser and FTP uploads, audit logs, and an admin dashboard.</p>
+      <p><code>PHP</code> <code>MySQL</code> <code>Tailwind CSS</code> <code>Alpine.js</code></p>
+      <p><a href="https://github.com/neikiri/sharecrate">Repository</a> &middot; <a href="https://share.neikiri.dev/">Live demo</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -68,7 +108,7 @@ My work ranges from embeddable Web Components and browser-based developer tools 
 <table>
   <tr>
     <td valign="top"><b>Frontend & UI Engineering</b></td>
-    <td>Production-grade web components built from scratch with strong attention to polish, accessibility, mobile behavior, dark/light theming, and predictable integration.</td>
+    <td>Web components built from scratch for predictable integration, with accessible interactions, responsive layouts, and polished dark/light themes.</td>
   </tr>
   <tr>
     <td valign="top"><b>Backend & Full-Stack Development</b></td>
@@ -166,7 +206,7 @@ My work ranges from embeddable Web Components and browser-based developer tools 
 
 ---
 
-<h2 align="center">📊 Github Activity</h2>
+<h2 align="center">📊 GitHub Activity</h2>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=neikiri&theme=tokyonight">
