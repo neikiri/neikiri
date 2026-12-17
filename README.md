@@ -24,7 +24,7 @@
 
 <p align="center">
   Open to interesting collaborations on developer tools, frontend components, and automation.<br>
-  <a href="mailto:neikiri@neikiri@dev">Get in touch by email</a>
+  <a href="mailto:neikiri@neikiri.dev">Get in touch by email</a>
 </p>
 
 ---
