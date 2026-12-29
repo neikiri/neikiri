@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="mask.svg" width="230" alt="neikiri mask logo"><br>
-  <sub><a href="https://github.com/neikiri/identity">Logos and profile images</a></sub>
+  <img src="mask.svg" width="230" alt="neikiri mask logo">
 </p>
 
 <h1 align="center">neikiri</h1>
@@ -73,6 +72,10 @@ I like building small, focused software that solves annoying real-world problems
 
 <p align="center">
 My work ranges from embeddable Web Components and browser-based developer tools to Linux automation, backend systems, and native desktop utilities. I usually prefer simple architecture, zero or minimal dependencies, clean UI, and tools that are easy to integrate, maintain, and actually use.
+</p>
+
+<p align="center">
+  You can find my logos and profile images in <a href="https://github.com/neikiri/identity">neikiri/identity</a>.
 </p>
 
 ---
