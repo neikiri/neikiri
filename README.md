@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.webp" width="230" alt="neikiri logo">
+  <img src="mask.svg" width="230" alt="neikiri mask logo">
 </p>
 
 <h1 align="center">neikiri</h1>
