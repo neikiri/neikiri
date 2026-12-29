@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="mask.svg" width="230" alt="neikiri mask logo">
+  <img src="mask.svg" width="230" alt="neikiri mask logo"><br>
+  <sub><a href="https://github.com/neikiri/identity">Logos and profile images</a></sub>
 </p>
 
 <h1 align="center">neikiri</h1>
@@ -48,16 +49,16 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>Neiki's Gallery</h3>
+      <p>A responsive image gallery and lightbox built with vanilla JavaScript and CSS. It supports masonry, grid, mosaic, and filmstrip layouts, plus tag filters, slideshows, and a slider for comparing before and after images.</p>
+      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
+      <p><a href="https://github.com/neikiri/neiki-gallery">Repository</a> &middot; <a href="https://neikiri.dev/gallery">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>Bash Prompt Generator</h3>
       <p>An interactive browser tool for designing Bash PS1 prompts visually. Users combine prompt elements, customize their styling, preview the result, and copy a ready-to-use configuration for <code>.bashrc</code>.</p>
       <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Bash</code></p>
       <p><a href="https://github.com/neikiri/bash-prompt-generator">Repository</a> &middot; <a href="https://neikiri.dev/bash-prompt-generator/">Live demo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>ShareCrate</h3>
-      <p>A self-hosted private file-sharing application for Apache and MySQL. It creates secure, short-lived links with optional passwords and download limits, while offering browser and FTP uploads, audit logs, and an admin dashboard.</p>
-      <p><code>PHP</code> <code>MySQL</code> <code>Tailwind CSS</code> <code>Alpine.js</code></p>
-      <p><a href="https://github.com/neikiri/sharecrate">Repository</a> &middot; <a href="https://share.neikiri.dev/">Live demo</a></p>
     </td>
   </tr>
 </table>
